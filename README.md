@@ -43,30 +43,6 @@ The **Stack Notes App** is a CRUD-based full-stack web application that allows u
 ---
 
 
-## 📁 Project Structure
-
-
----
-
-stack_notes_app/
-├── backend/                # Express server & APIs
-│   ├── models/             # Database schemas
-│   ├── routes/             # API routes
-│   ├── controllers/        # Request handlers
-│   ├── config/             # DB & app configuration
-│   └── server.js           # Backend entry point
-├── client/                 # React frontend
-│   ├── public/             # Static files
-│   └── src/
-│       ├── components/     # Reusable UI components
-│       ├── pages/          # Page-level components
-│       ├── App.js          # Main App component
-│       └── index.js        # React DOM entry point
-├── package.json            # Project dependencies
-└── README.md               # Project documentation
-
----
-
 
 ---
 
